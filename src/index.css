@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 30% 96%;
+    --foreground: 25 15% 12%;
+    --card: 40 35% 99%;
+    --card-foreground: 25 15% 12%;
+    --popover: 40 35% 99%;
+    --popover-foreground: 25 15% 12%;
+    --primary: 25 15% 12%;
+    --primary-foreground: 40 30% 97%;
+    --secondary: 35 20% 92%;
+    --secondary-foreground: 25 15% 12%;
+    --muted: 35 20% 92%;
+    --muted-foreground: 25 8% 42%;
+    --accent: 18 70% 52%;
+    --accent-foreground: 40 30% 97%;
+    --destructive: 0 65% 45%;
+    --destructive-foreground: 40 30% 97%;
+    --border: 30 15% 87%;
+    --input: 30 15% 87%;
+    --ring: 25 15% 12%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 25 12% 8%;
+    --foreground: 40 20% 92%;
+    --card: 25 12% 11%;
+    --card-foreground: 40 20% 92%;
+    --popover: 25 12% 11%;
+    --popover-foreground: 40 20% 92%;
+    --primary: 40 20% 92%;
+    --primary-foreground: 25 12% 8%;
+    --secondary: 25 8% 16%;
+    --secondary-foreground: 40 20% 92%;
+    --muted: 25 8% 16%;
+    --muted-foreground: 25 8% 60%;
+    --accent: 18 65% 55%;
+    --accent-foreground: 40 20% 92%;
+    --destructive: 0 60% 50%;
+    --destructive-foreground: 40 20% 92%;
+    --border: 25 8% 20%;
+    --input: 25 8% 20%;
+    --ring: 40 20% 92%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html, body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1, "ss01" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
